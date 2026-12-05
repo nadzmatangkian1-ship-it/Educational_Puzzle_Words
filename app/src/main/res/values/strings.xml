@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Puzzle Words</string>
+    <string name="app_subtitle">Learn, Play &amp; Discover!</string>
+    <string name="app_desc">Explore words, solve puzzles, and grow your vocabulary</string>
+    <string name="start">START</string>
+    <string name="home_note">Tap here to begin your puzzle journey</string>
+
+    <string name="choose_mode">Choose Your Game Mode</string>
+    <string name="mode_classic_title">Classic Mode</string>
+    <string name="mode_classic_desc">Tap to play at your own pace — no time limit</string>
+    <string name="mode_timed_title">Timed Mode</string>
+    <string name="mode_timed_desc">Tap for the 60-second challenge — beat the clock! ⏱️</string>
+    <string name="mode_zen_title">Zen Mode</string>
+    <string name="mode_zen_desc">Tap to relax and learn — take all the time you need 🧘</string>
+    <string name="mode_note">Tap a mode to proceed</string>
+
+    <string name="pick_theme">Pick a Theme for Your Word List</string>
+    <string name="theme_note">Tap your chosen theme to start playing</string>
+
+    <string name="btn_home">Home</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_hint">💡 Hint</string>
+    <string name="btn_play_again">Play Again</string>
+    <string name="btn_next_level">Next Level</string>
+
+    <string name="msg_initial">Tap the first letter of a word, then each letter in order.</string>
+    <string name="msg_good">Good — keep going!</string>
+    <string name="msg_wrong">❌ Wrong letter! Tap a lit letter to undo.</string>
+    <string name="msg_removed">Letter removed.</string>
+    <string name="msg_hint">💡 Hint: the glowing letter comes next.</string>
+
+    <string name="res_win_title">⭐ Great Job! You Did It! 🏆</string>
+    <string name="res_lose_title">⏱️ Time’s Up! Nice Try!</string>
+</resources>

@@ -1,0 +1,82 @@
+{
+  "difficulties": [
+    {
+      "id": 0,
+      "name": "Easy",
+      "color": "#3F9B63",
+      "gridSize": 7,
+      "wordCount": 5
+    },
+    {
+      "id": 1,
+      "name": "Medium",
+      "color": "#E0A020",
+      "gridSize": 9,
+      "wordCount": 5
+    },
+    {
+      "id": 2,
+      "name": "Difficult",
+      "color": "#D2483C",
+      "gridSize": 10,
+      "wordCount": 6
+    },
+    {
+      "id": 3,
+      "name": "2x2",
+      "color": "#3B82C4",
+      "gridSize": 2,
+      "wordCount": 1
+    }
+  ],
+  "themes": [
+    {
+      "id": "animals",
+      "name": "Animals",
+      "emoji": "🐾",
+      "backgroundColor": "#CFE8B0",
+      "wordPools": {
+        "easy": "CAT DOG RAT COW PIG HEN FOX BAT OWL ANT BEE ELK APE EEL",
+        "medium": "TIGER ZEBRA HORSE SHEEP EAGLE SNAKE WHALE MOUSE PANDA KOALA LLAMA OTTER CAMEL RHINO",
+        "difficult": "GIRAFFE ELEPHANT PENGUIN DOLPHIN LEOPARD GORILLA CHEETAH BUFFALO OSTRICH PLATYPUS KANGAROO FLAMINGO HEDGEHOG CROCODILE",
+        "2x2": "OX"
+      }
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "emoji": "🍎",
+      "backgroundColor": "#FFD9A8",
+      "wordPools": {
+        "easy": "PIE JAM EGG TEA RICE CORN BEAN CAKE SOUP MILK FISH NUT PEA BUN",
+        "medium": "APPLE BREAD PIZZA PASTA LEMON MANGO GRAPE BACON SALAD HONEY BERRY CREAM TOAST PEACH",
+        "difficult": "BROCCOLI PANCAKE SANDWICH CHOCOLATE AVOCADO DUMPLING PINEAPPLE CUCUMBER OMELETTE MUSHROOM LASAGNA STRAWBERRY",
+        "2x2": "OJ"
+      }
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "emoji": "🔬",
+      "backgroundColor": "#BFD8F5",
+      "wordPools": {
+        "easy": "SUN ATOM GAS ION DNA CELL MASS HEAT LENS WAVE ROCK MOON STAR FORCE",
+        "medium": "ENERGY MAGNET PLANET OXYGEN ORBIT LASER FOSSIL VIRUS PRISM SOLAR LIGHT CARBON GRAVITY",
+        "difficult": "MOLECULE NEUTRON PROTON ELECTRON CHEMISTRY BIOLOGY PHYSICS GALAXY TELESCOPE VOLCANO MICROSCOPE EVOLUTION",
+        "2x2": "PH UV"
+      }
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "emoji": "✈️",
+      "backgroundColor": "#BFEAF0",
+      "wordPools": {
+        "easy": "MAP BUS CAR SEA TRIP TAXI BAG JET INN TOUR SHIP PORT ROAD CAMP",
+        "medium": "HOTEL BEACH TICKET FLIGHT PLANE TRAIN ISLAND CRUISE GUIDE SUNSET PICNIC TRAVEL HIKING DESERT",
+        "difficult": "PASSPORT LUGGAGE ADVENTURE AIRPORT SOUVENIR ITINERARY MOUNTAIN EXPLORER CAMPSITE VOYAGE HARBOR RAILWAY",
+        "2x2": "GO ID"
+      }
+    }
+  ]
+}

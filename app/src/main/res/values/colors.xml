@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ink">#222222</color>
+    <color name="cream">#FFFDF6</color>
+    <color name="app_bg">#D6F5E3</color>
+    <color name="green_go">#3B7D5A</color>
+    <color name="note_gray">#555555</color>
+    <color name="icon_gradient_start">#5B9CF5</color>
+    <color name="icon_gradient_end">#3B73E0</color>
+
+    <!-- Difficulty colors -->
+    <color name="diff_easy">#3F9B63</color>
+    <color name="diff_medium">#E0A020</color>
+    <color name="diff_difficult">#D2483C</color>
+    <color name="diff_2x2">#3B82C4</color>
+
+    <!-- Grid cell status colors -->
+    <color name="cell_default">#FFFFFF</color>
+    <color name="cell_selected">#FFE27A</color>
+    <color name="cell_bad">#FF7B7B</color>
+    <color name="cell_hint">#BDE6FF</color>
+
+    <!-- Word found pastel palette -->
+    <color name="word_color_1">#FFB3B3</color>
+    <color name="word_color_2">#B3E5B3</color>
+    <color name="word_color_3">#B3D1FF</color>
+    <color name="word_color_4">#FFD9A0</color>
+    <color name="word_color_5">#E0B3FF</color>
+    <color name="word_color_6">#A8ECEC</color>
+</resources>
